@@ -13,7 +13,7 @@ The game has all assets and data installed. Patches are made in order to overwri
 | Cut off online features      | Prevent cheating in Competition Mode | Partial |
 | Revamped Special      |  | No |
 | Unused Content      | Feature unused content |   No |
-| Offline      | Play the game offline without a 3DS or emulating.      |   No |
+| Offline      | Play the game offline without a 3DS or emulating.      |   Partial (Not Released + Crashes at main menu |
 | Launcher | Choose what features to turn on/off |  No |
 | Built-In Modding | Import mods made by the community (skin mods, new content mods)  |  No |
 | Open Source | Can build and install mods locally on your device  |  No |
