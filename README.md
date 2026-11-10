@@ -1,6 +1,7 @@
 # Shuffle Local
 Runs Pokémon Shuffle on Mobile by locally importing data instead of online and a local save.
-
+# DISCLAIMER
+I apologize if this project takes a very long time to update, as it is a side project, and a solo project aswell. If you're interested in Pokémon Shuffle related content, I'm currently making a shuffle/tropezi remake. Stay tuned!
 # Installation Guide
 Simply install the APK. It is signed differently, thus it can be installed alongside the official Pokémon Shuffle.
 
